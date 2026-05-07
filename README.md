@@ -30,4 +30,6 @@ Github repositories used:
 [DA7](https://github.com/MacIsaac-GU-CPSC222/DAs/blob/main/DA7-Machine-Learning.ipynb)
 
 
+To run the program, run Technical_Report.ipynb with utils.py and the csv files.
+
 
